@@ -88,16 +88,29 @@ export const HOW_IT_WORKS = [
 
 export const PRICING = [
   {
-    id: "cbm",
-    label: "Transport par CBM",
-    price: "330.000 FCFA",
-    unit: "/ CBM",
+    id: "maritime" as const,
+    title: "Fret maritime",
+    delays: [{ label: "Colis maritime", value: "45 jours" }],
+    items: [
+      { label: "CBM léger", price: "330.000 FCFA", unit: "/ CBM" },
+      { label: "CBM lourd", price: "350.000 FCFA", unit: "/ CBM" },
+      { label: "Billbag", price: "400.000 FCFA", unit: "" },
+    ],
   },
   {
-    id: "billbag",
-    label: "Transport / Billbag",
-    price: "400.000 FCFA",
-    unit: "",
+    id: "aerien" as const,
+    title: "Fret aérien",
+    delays: [
+      { label: "Colis express", value: "72 h" },
+      { label: "Colis normal", value: "14 jours" },
+    ],
+    items: [
+      { label: "Normal", price: "8.500 FCFA", unit: "/ kg" },
+      { label: "Express sans batterie", price: "12.000 FCFA", unit: "/ kg" },
+      { label: "Express avec batterie", price: "13.000 FCFA", unit: "/ kg" },
+      { label: "Téléphone sans carton", price: "4.500 FCFA", unit: "" },
+      { label: "Téléphone avec carton", price: "8.000 FCFA", unit: "" },
+    ],
   },
 ];
 
@@ -109,12 +122,14 @@ export const WHY_US = [
   "Transport maritime et aérien rapide et sécurisé",
   "Livraison à Yaoundé, Douala et partout au Cameroun",
 ];
+
 export const NETWORK_COUNTRIES = [
   { country: "Mali", city: "Bamako", code: "ML" },
   { country: "Togo", city: "Lomé", code: "TG" },
   { country: "Gabon", city: "Libreville", code: "GA" },
   { country: "Guinée équatoriale", city: "Malabo", code: "GQ" },
 ];
+
 export type Office = {
   country: string;
   city: string;
@@ -162,7 +177,7 @@ export const FAQ_ITEMS = [
   {
     question: "Quel est le délai de livraison Chine → Cameroun ?",
     answer:
-      "Le délai dépend du mode de transport choisi : le fret maritime est plus économique, le fret aérien est plus rapide. Nous vous conseillons selon vos priorités.",
+      "Après le départ, comptez 72 h pour un colis aérien express, 14 jours pour un colis aérien normal et 45 jours pour un colis maritime.",
   },
   {
     question: "Faites-vous le contrôle qualité ?",
@@ -176,7 +191,7 @@ export const FAQ_ITEMS = [
   {
     question: "Quel est le prix du CBM ?",
     answer:
-      "Le transport par CBM est facturé à 300 000 FCFA. Le tarif exact dépend du volume, du produit et du mode de transport choisi.",
+      "Par voie maritime, le CBM léger est à 330 000 FCFA et le CBM lourd à 350 000 FCFA. Le coût final dépend du volume, du produit et du mode de transport choisi.",
   },
   {
     question: "Puis-je venir acheter moi-même en Chine ?",
