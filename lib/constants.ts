@@ -94,7 +94,7 @@ export const PRICING = [
     items: [
       { label: "CBM léger", price: "330.000 FCFA", unit: "/ CBM" },
       { label: "CBM lourd", price: "350.000 FCFA", unit: "/ CBM" },
-      { label: "Billbag", price: "400.000 FCFA", unit: "" },
+      { label: "Bigball", price: "400.000 FCFA", unit: "" },
     ],
   },
   {

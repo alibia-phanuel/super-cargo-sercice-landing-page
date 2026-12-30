@@ -14,6 +14,7 @@ import Tracking from "@/components/sections/Tracking";
 import QuoteForm from "@/components/sections/QuoteForm";
 import FAQ from "@/components/sections/FAQ";
 import FinalCTA from "@/components/sections/FinalCTA";
+import NewYearBanner from "@/components/layout/NewYearBanner";
 
 export default function Home() {
   return (
@@ -36,6 +37,7 @@ export default function Home() {
       </main>
       <Footer />
       <WhatsAppButton />
+      <NewYearBanner />
     </>
   );
 }

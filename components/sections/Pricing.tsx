@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import Container from "@/components/ui/Container";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Button from "@/components/ui/Button";
+import BigballGallery from "@/components/sections/BigballGallery";
 import { PRICING } from "@/lib/constants";
 
 const ICONS = { maritime: Ship, aerien: Plane };
@@ -98,6 +99,8 @@ export default function Pricing() {
             );
           })}
         </motion.div>
+
+        <BigballGallery />
 
         <motion.div
           initial={{ opacity: 0, y: 16 }}
